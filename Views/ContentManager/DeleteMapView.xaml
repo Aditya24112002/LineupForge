@@ -1,0 +1,32 @@
+﻿<UserControl
+    x:Class="LineupForge.Views.ContentManager.DeleteMapView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock
+            Text="Select Map"
+            Margin="0,0,0,5"/>
+
+        <ComboBox
+            Grid.Row="1"
+            x:Name="MapComboBox"/>
+
+        <Button
+            Grid.Row="2"
+            Height="35"
+            Margin="0,15,0,0"
+            VerticalAlignment="Top"
+            Content="Delete"
+            x:Name="DeleteButton"/>
+
+    </Grid>
+
+</UserControl>

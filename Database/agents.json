@@ -1,0 +1,27 @@
+{
+  "Categories": [
+    {
+      "Name": "Duelist",
+      "Agents": []
+    },
+    {
+      "Name": "Controller",
+      "Agents": [
+        {
+          "Id": "BRIM",
+          "Name": "Brimstone",
+          "ImageFile": "BRIM.png",
+          "Description": "OG controller with the best lineup ability."
+        }
+      ]
+    },
+    {
+      "Name": "Sentinel",
+      "Agents": []
+    },
+    {
+      "Name": "Initiator",
+      "Agents": []
+    }
+  ]
+}

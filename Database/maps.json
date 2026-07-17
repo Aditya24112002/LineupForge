@@ -1,0 +1,44 @@
+{
+  "Maps": [
+    {
+      "Id": "ASC",
+      "Name": "Ascent",
+      "SiteCount": 2,
+      "ImageFile": "",
+      "BorderColor": "#FFFFFF",
+      "HoverColor": "#FFA500",
+      "SelectColor": "#00FF00",
+      "Description": ""
+    },
+    {
+      "Id": "SUN",
+      "Name": "Sunset",
+      "SiteCount": 2,
+      "ImageFile": "SUN.png",
+      "BorderColor": "#FA9076",
+      "HoverColor": "#DC786B",
+      "SelectColor": "#BD554A",
+      "Description": "Sunset is very good for lineup plays cause of its low walls and small size."
+    },
+    {
+      "Id": "BND",
+      "Name": "Bind",
+      "SiteCount": 2,
+      "ImageFile": "BND.png",
+      "BorderColor": "#C8C4C6",
+      "HoverColor": "#C0A38F",
+      "SelectColor": "#7E6852",
+      "Description": "Bind is very good for lineups as it is a small map with lots of safe spots."
+    },
+    {
+      "Id": "ABS",
+      "Name": "Abyss",
+      "SiteCount": 2,
+      "ImageFile": "ABS.png",
+      "BorderColor": "#ADBEC6",
+      "HoverColor": "#6396C3",
+      "SelectColor": "#3C617B",
+      "Description": "One of the first map where you can fall in the void. Great for lineups."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "Lineups": [
+    {
+      "MapId": "ASC",
+      "AgentId": "JET",
+
+      "SiteId": "A",
+      "EndLocationId": "GEN",
+      "StartLocationId": "TREE",
+
+      "ImageFile": "ASC_JET_A_GEN_TREE.png",
+
+      "Description": "",
+
+      "CreatedBy": "Admin"
+    }
+  ]
+}
