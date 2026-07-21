@@ -1,18 +1,13 @@
 {
   "Lineups": [
     {
-      "MapId": "ASC",
-      "AgentId": "JET",
-
-      "SiteId": "A",
-      "EndLocationId": "GEN",
-      "StartLocationId": "TREE",
-
-      "ImageFile": "ASC_JET_A_GEN_TREE.png",
-
-      "Description": "",
-
-      "CreatedBy": "Admin"
+      "MapId": "ABS",
+      "AgentId": "BRIM",
+      "Site": "A",
+      "EndLocation": "tmp",
+      "StartLocation": "st tmp",
+      "ImageFile": "ABS/BRIM/ABS_BRIM_A_st_tmp_tmp.png",
+      "Description": "tmp"
     }
   ]
 }

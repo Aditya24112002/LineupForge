@@ -43,6 +43,8 @@ public static class AppPaths
         Path.Combine(DatabaseFolder, "maps.json");
     public static string AgentsJson =>
         Path.Combine(DatabaseFolder, "agents.json");
+    public static string LineupsJson =>
+        Path.Combine(DatabaseFolder, "lineups.json");
 
     public static void EnsureDirectories()
     {
@@ -53,6 +55,9 @@ public static class AppPaths
         Directory.CreateDirectory(AgentsFolder);
 
         Directory.CreateDirectory(LineupsFolder);
+
+        if (!File.Exists(LineupsJson))
+            File.WriteAllText(LineupsJson, "{\"Lineups\":[]}");
     }
 
 

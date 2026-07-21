@@ -22,40 +22,37 @@ public partial class CreateLineupDialog : Window
         AddLineupButton.Click += AddLineupButton_Click;
         DeleteMapButton.Click += DeleteMapButton_Click;
         DeleteAgentButton.Click += DeleteAgentButton_Click;
+        DeleteLineupButton.Click += DeleteLineupButton_Click;
     }
     private void AddMapButton_Click(
-    object sender,
-    RoutedEventArgs e)
+    object sender, RoutedEventArgs e)
     {
-        EditorHost.Content =
-            new AddMapView();
+        EditorHost.Content = new AddMapView();
     }
     private void AddAgentButton_Click(
-    object sender,
-    RoutedEventArgs e)
+    object sender,RoutedEventArgs e)
     {
-        EditorHost.Content =
-            new AddAgentView();
+        EditorHost.Content = new AddAgentView();
     }
     private void AddLineupButton_Click(
-        object sender,
-        RoutedEventArgs e)
+        object sender, RoutedEventArgs e)
     {
-        MessageBox.Show("Add Lineup");
+        EditorHost.Content = new AddLineupView();
     }
 
     private void DeleteMapButton_Click(
-    object sender,
-    RoutedEventArgs e)
+    object sender, RoutedEventArgs e)
     {
-        EditorHost.Content =
-            new DeleteMapView();
+        EditorHost.Content = new DeleteMapView();
     }
     private void DeleteAgentButton_Click(
-        object sender,
-        RoutedEventArgs e)
+        object sender, RoutedEventArgs e)
     {
-        EditorHost.Content =
-            new DeleteAgentView();
+        EditorHost.Content = new DeleteAgentView();
+    }
+    private void DeleteLineupButton_Click(
+        object sender, RoutedEventArgs e)
+    {
+        EditorHost.Content = new DeleteLineupView();
     }
 }

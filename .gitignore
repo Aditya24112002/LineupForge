@@ -19,3 +19,6 @@ obj/
 # Windows
 Thumbs.db
 Desktop.ini
+
+# FileTreeGenerator
+fileTreeGenerator.py

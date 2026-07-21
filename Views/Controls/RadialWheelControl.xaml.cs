@@ -11,9 +11,6 @@ using System.Windows.Shapes;
 
 namespace LineupForge.Views.Controls;
 
-/// <summary>
-/// Wires the radial wheel's focused state, rendering, visual, and center-display components.
-/// </summary>
 public partial class RadialWheelControl : UserControl
 {
     private readonly WheelStateManager _state = new();
@@ -235,3 +232,4 @@ public partial class RadialWheelControl : UserControl
         dialog.ShowDialog();
     }
 }
+

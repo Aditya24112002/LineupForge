@@ -11,4 +11,8 @@
     public string SelectColor { get; set; } = "#00FF00";
 
     public string Description { get; set; } = "";
+    public override string ToString()
+    {
+        return Name;
+    }
 }

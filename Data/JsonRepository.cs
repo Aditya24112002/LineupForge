@@ -61,4 +61,55 @@ public static class JsonRepository
             AppPaths.AgentsJson,
             json);
     }
+
+    public static LineupsFileModel LoadLineups()
+    {
+        if (!File.Exists(AppPaths.LineupsJson))
+            return new LineupsFileModel();
+
+        using JsonDocument document = JsonDocument.Parse(File.ReadAllText(AppPaths.LineupsJson));
+        if (!document.RootElement.TryGetProperty("Lineups", out JsonElement lineups) ||
+            lineups.ValueKind != JsonValueKind.Array)
+            return new LineupsFileModel();
+
+        LineupsFileModel result = new();
+        foreach (JsonElement item in lineups.EnumerateArray())
+        {
+            result.Lineups.Add(new LineupDataModel
+            {
+                MapId = GetString(item, "MapId"),
+                AgentId = GetString(item, "AgentId"),
+                Site = GetString(item, "Site", "SiteId"),
+                EndLocation = GetString(item, "EndLocation", "EndLocationId"),
+                StartLocation = GetString(item, "StartLocation", "StartLocationId"),
+                ImageFile = GetString(item, "ImageFile"),
+                Description = GetString(item, "Description")
+            });
+        }
+
+        return result;
+    }
+
+    public static void SaveLineups(LineupsFileModel lineups)
+    {
+        string json = JsonSerializer.Serialize(lineups, new JsonSerializerOptions
+        {
+            WriteIndented = true
+        });
+        File.WriteAllText(AppPaths.LineupsJson, json);
+    }
+
+    private static string GetString(JsonElement item, string propertyName, string? legacyPropertyName = null)
+    {
+        if (item.TryGetProperty(propertyName, out JsonElement property) &&
+            property.ValueKind == JsonValueKind.String)
+            return property.GetString() ?? "";
+
+        if (legacyPropertyName is not null &&
+            item.TryGetProperty(legacyPropertyName, out property) &&
+            property.ValueKind == JsonValueKind.String)
+            return property.GetString() ?? "";
+
+        return "";
+    }
 }

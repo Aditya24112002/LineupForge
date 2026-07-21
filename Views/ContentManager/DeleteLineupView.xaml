@@ -1,0 +1,87 @@
+<UserControl
+    x:Class="LineupForge.Views.ContentManager.DeleteLineupView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+
+        <Grid Margin="10">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="250"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="110"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Row="0" Text="Map" VerticalAlignment="Center"/>
+            <ComboBox Grid.Row="0" Grid.Column="1" x:Name="MapComboBox" DisplayMemberPath="Name"/>
+
+            <TextBlock Grid.Row="1" Text="Agent" VerticalAlignment="Center" Margin="0,8,0,0"/>
+            <ComboBox Grid.Row="1" Grid.Column="1" x:Name="AgentComboBox" DisplayMemberPath="Name" Margin="0,8,0,0"/>
+
+            <TextBlock Grid.Row="2" Text="Site" VerticalAlignment="Center" Margin="0,8,0,0"/>
+            <ComboBox Grid.Row="2" Grid.Column="1" x:Name="SiteComboBox" Margin="0,8,0,0"/>
+
+            <TextBlock Grid.Row="3" Text="End Location" VerticalAlignment="Center" Margin="0,8,0,0"/>
+            <ComboBox Grid.Row="3" Grid.Column="1" x:Name="EndLocationComboBox" Margin="0,8,0,0"/>
+
+            <TextBlock Grid.Row="4" Text="Start Location" VerticalAlignment="Center" Margin="0,8,0,0"/>
+            <ComboBox Grid.Row="4" Grid.Column="1" x:Name="StartLocationComboBox" Margin="0,8,0,0"/>
+
+            <Border
+                Grid.Row="5"
+                Grid.ColumnSpan="2"
+                Margin="0,15,0,10"
+                Padding="6"
+                BorderBrush="LightGray"
+                BorderThickness="1"
+                CornerRadius="4">
+
+                <Grid>
+                    <Image x:Name="LineupImagePreview" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                    <TextBlock x:Name="MissingImageText" Text="No image available" Foreground="Gray" FontSize="18"
+                               HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed"/>
+                </Grid>
+
+            </Border>
+
+            <Border Grid.Row="6" Grid.ColumnSpan="2" Padding="10" BorderBrush="LightGray" BorderThickness="1" CornerRadius="4">
+
+                <StackPanel>
+                    <TextBlock Text="Selected Lineup" FontWeight="Bold" Margin="0,0,0,6"/>
+                    <TextBlock x:Name="SummaryMapText"/>
+                    <TextBlock x:Name="SummaryAgentText"/>
+                    <TextBlock x:Name="SummarySiteText"/>
+                    <TextBlock x:Name="SummaryEndText"/>
+                    <TextBlock x:Name="SummaryStartText"/>
+                    <TextBlock x:Name="SummaryImageText"/>
+                    <TextBlock x:Name="ImagePathText" TextWrapping="Wrap" Margin="0,6,0,0"/>
+                    <TextBlock Text="Description:" FontWeight="SemiBold" Margin="0,8,0,0"/>
+                    <TextBlock x:Name="DescriptionText" TextWrapping="Wrap"/>
+                </StackPanel>
+
+            </Border>
+
+            <Grid Grid.Row="7" Grid.ColumnSpan="2" Margin="0,15,0,0">
+                <TextBlock x:Name="StatusText" Foreground="DarkOrange" VerticalAlignment="Center" TextWrapping="Wrap" Margin="0,0,10,0"/>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button x:Name="DeleteButton" Content="Delete" Width="100" Height="35" Margin="0,0,8,0" IsEnabled="False"/>
+                    <Button x:Name="UndoButton" Content="Undo Last Delete" Width="130" Height="35" IsEnabled="False"/>
+                </StackPanel>
+            </Grid>
+
+        </Grid>
+
+    </ScrollViewer>
+
+</UserControl>

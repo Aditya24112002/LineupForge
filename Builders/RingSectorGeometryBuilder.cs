@@ -1,7 +1,7 @@
 ﻿using System.Windows;
 using System.Windows.Media;
 
-namespace LineupForge.Helpers;
+namespace LineupForge.Builders;
 
 public static class RingSectorGeometryBuilder
 {
