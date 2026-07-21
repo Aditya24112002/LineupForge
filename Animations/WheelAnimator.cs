@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
-using LineupForge.Views.Controls;
+using LineupForge.Models;
 
 namespace LineupForge.Animations;
 
@@ -25,7 +25,7 @@ public static class WheelAnimator
 
     public static void AnimateCenterState(
     Brush? brush,
-    RadialWheelControl.WheelState state)
+    WheelState state)
     {
         AnimateBrush(
             brush,
@@ -34,12 +34,12 @@ public static class WheelAnimator
 
     public static void AnimateCenterHover(
     Brush? brush,
-    RadialWheelControl.WheelState state)
+    WheelState state)
     {
         AnimateBrush(
             brush,
 
-            state == RadialWheelControl.WheelState.MapSelection
+            state == WheelState.MapSelection
                 ? CenterTheme.HoverMapColor
                 : CenterTheme.HoverBackColor);
     }

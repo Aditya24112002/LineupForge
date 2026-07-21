@@ -1,7 +1,7 @@
 ﻿using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Shapes;
-using static LineupForge.Views.Controls.RadialWheelControl;
+using LineupForge.Models;
 public class WheelSectorViewData
 {
     public int RingIndex { get; set; }

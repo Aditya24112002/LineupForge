@@ -1,22 +1,22 @@
 ﻿using System.Windows.Media;
-using LineupForge.Views.Controls;
+using LineupForge.Models;
 
 namespace LineupForge.Animations;
 
 public static class CenterTheme
 {
     public static Color GetStateColor(
-        RadialWheelControl.WheelState state)
+        WheelState state)
     {
         return state switch
         {
-            RadialWheelControl.WheelState.MapSelection
+            WheelState.MapSelection
                 => Colors.LimeGreen,
 
-            RadialWheelControl.WheelState.AgentSelection
+            WheelState.AgentSelection
                 => Colors.Yellow,
 
-            RadialWheelControl.WheelState.LineupSelection
+            WheelState.LineupSelection
                 => Colors.White,
 
             _ => Colors.Gray
